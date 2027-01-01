@@ -1,0 +1,60 @@
+{
+  "trained_rows": 15015,
+  "date_min": "2025-12-01",
+  "date_max": "2026-12-21",
+  "distinct_suburbs": 717,
+  "price_cap": 1000000,
+  "feature_cols": [
+    "land_m2",
+    "log_land_m2",
+    "month_index",
+    "month_sin",
+    "month_cos",
+    "suburb_median_price",
+    "suburb_sale_count",
+    "city",
+    "sale_type"
+  ],
+  "prediction_month": "2026-12",
+  "prediction_month_index": 12,
+  "prediction_calendar_month": 12,
+  "city_medians": {
+    "Adelaide": 869000.0,
+    "Brisbane": 910500.0,
+    "Canberra": 954000.0,
+    "Gold Coast": 956000.0,
+    "Melbourne": 750000.0,
+    "Perth": 880000.0
+  },
+  "global_median": 845000.0,
+  "sale_types": [
+    "auction",
+    "prior to auction",
+    "private treaty",
+    "sold prior to auction",
+    "unknown"
+  ],
+  "evaluation": {
+    "model": "Hist gradient boosting",
+    "test_month": "2026-12",
+    "test_rows": 570,
+    "mae": 59828.92690257182,
+    "mape_pct": 7.742779102290213,
+    "per_city_mae": {
+      "Adelaide": 61155.88508883835,
+      "Brisbane": 66411.59935343421,
+      "Canberra": 63762.61726836569,
+      "Gold Coast": 46348.40174666261,
+      "Melbourne": 59879.497568910396,
+      "Perth": 56192.53429945327
+    },
+    "per_city_test_rows": {
+      "Adelaide": 18,
+      "Brisbane": 65,
+      "Canberra": 16,
+      "Gold Coast": 18,
+      "Melbourne": 373,
+      "Perth": 80
+    }
+  }
+}

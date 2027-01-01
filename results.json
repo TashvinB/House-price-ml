@@ -1,0 +1,299 @@
+{
+  "dataset": {
+    "raw_rows_by_city": {
+      "Gold Coast": 333,
+      "Brisbane": 2904,
+      "Perth": 3358,
+      "Canberra": 451,
+      "Melbourne": 7902,
+      "Adelaide": 870
+    },
+    "raw_rows": 15818,
+    "withheld_or_blank_price": 803,
+    "missing_sold_date": 0,
+    "price_above_cap_dropped": 0,
+    "exact_duplicates_dropped": 0,
+    "implausible_land_set_missing": 3,
+    "missing_land_m2": 2029,
+    "clean_rows": 15015,
+    "clean_rows_by_city": {
+      "Adelaide": 785,
+      "Brisbane": 2723,
+      "Canberra": 374,
+      "Gold Coast": 317,
+      "Melbourne": 7738,
+      "Perth": 3078
+    },
+    "date_min": "2025-12-01",
+    "date_max": "2026-12-21",
+    "distinct_suburbs": 717
+  },
+  "split": {
+    "method": "time-based: train on all months before the latest, test on latest month",
+    "test_month": "2026-12",
+    "train_rows": 14445,
+    "test_rows": 570,
+    "train_months": [
+      "2025-12",
+      "2026-11"
+    ],
+    "test_rows_by_city": {
+      "Adelaide": 18,
+      "Brisbane": 65,
+      "Canberra": 16,
+      "Gold Coast": 18,
+      "Melbourne": 373,
+      "Perth": 80
+    },
+    "test_unseen_suburb_rows": 22
+  },
+  "features": [
+    "land_m2",
+    "log_land_m2",
+    "month_index",
+    "month_sin",
+    "month_cos",
+    "suburb_median_price",
+    "suburb_sale_count",
+    "city",
+    "sale_type"
+  ],
+  "models": {
+    "Global median baseline": {
+      "mae": 106147.9403508772,
+      "rmse": 127041.80214309348,
+      "mape_pct": 14.594301212920957,
+      "median_ape_pct": 11.573253204876748,
+      "r2": -0.13813181599805358
+    },
+    "Suburb median baseline": {
+      "mae": 70103.61929824561,
+      "rmse": 95276.54889564856,
+      "mape_pct": 9.173926475168983,
+      "median_ape_pct": 6.741573033707865,
+      "r2": 0.3598653910915115
+    },
+    "Ridge regression": {
+      "mae": 64747.59402222683,
+      "rmse": 86773.93650262778,
+      "mape_pct": 8.4069778230106,
+      "median_ape_pct": 6.010102894270177,
+      "r2": 0.469020356191042
+    },
+    "Random forest": {
+      "mae": 60353.607383074785,
+      "rmse": 76570.78831205514,
+      "mape_pct": 7.8400594991854256,
+      "median_ape_pct": 6.398483301329752,
+      "r2": 0.5865476078569206
+    },
+    "Hist gradient boosting": {
+      "mae": 59828.92690257182,
+      "rmse": 76227.78713451368,
+      "mape_pct": 7.742779102290213,
+      "median_ape_pct": 6.260415775267777,
+      "r2": 0.590243456598821
+    }
+  },
+  "best_model": "Hist gradient boosting",
+  "best_ml_model": "Hist gradient boosting",
+  "per_city": {
+    "Global median baseline": {
+      "Adelaide": {
+        "n": 18,
+        "mae": 72944.44444444444,
+        "mape_pct": 9.511590635484911
+      },
+      "Brisbane": {
+        "n": 65,
+        "mae": 83025.93846153846,
+        "mape_pct": 9.796363101108344
+      },
+      "Canberra": {
+        "n": 16,
+        "mae": 87125.0,
+        "mape_pct": 9.217628955097195
+      },
+      "Gold Coast": {
+        "n": 18,
+        "mae": 93183.44444444444,
+        "mape_pct": 9.685346670585021
+      },
+      "Melbourne": {
+        "n": 373,
+        "mae": 120059.06970509383,
+        "mape_pct": 17.35488150384575
+      },
+      "Perth": {
+        "n": 80,
+        "mae": 74266.3125,
+        "mape_pct": 8.944879425845293
+      }
+    },
+    "Suburb median baseline": {
+      "Adelaide": {
+        "n": 18,
+        "mae": 73013.88888888889,
+        "mape_pct": 9.461853048804874
+      },
+      "Brisbane": {
+        "n": 65,
+        "mae": 91217.21538461538,
+        "mape_pct": 11.306931374732777
+      },
+      "Canberra": {
+        "n": 16,
+        "mae": 53312.5,
+        "mape_pct": 6.155231314910141
+      },
+      "Gold Coast": {
+        "n": 18,
+        "mae": 51308.444444444445,
+        "mape_pct": 5.7040163241746225
+      },
+      "Melbourne": {
+        "n": 373,
+        "mae": 68962.02949061662,
+        "mape_pct": 9.303059989949539
+      },
+      "Perth": {
+        "n": 80,
+        "mae": 65203.8125,
+        "mape_pct": 8.158460318566474
+      }
+    },
+    "Ridge regression": {
+      "Adelaide": {
+        "n": 18,
+        "mae": 70239.06297899151,
+        "mape_pct": 9.009125569369738
+      },
+      "Brisbane": {
+        "n": 65,
+        "mae": 78988.85899734325,
+        "mape_pct": 9.674715907321957
+      },
+      "Canberra": {
+        "n": 16,
+        "mae": 44230.54478769133,
+        "mape_pct": 5.167842381251663
+      },
+      "Gold Coast": {
+        "n": 18,
+        "mae": 41082.785743921784,
+        "mape_pct": 4.531852227794662
+      },
+      "Melbourne": {
+        "n": 373,
+        "mae": 64845.64760393121,
+        "mape_pct": 8.650801135834511
+      },
+      "Perth": {
+        "n": 80,
+        "mae": 60911.802599501796,
+        "mape_pct": 7.624361537810706
+      }
+    },
+    "Random forest": {
+      "Adelaide": {
+        "n": 18,
+        "mae": 64129.54174642255,
+        "mape_pct": 8.47525758145706
+      },
+      "Brisbane": {
+        "n": 65,
+        "mae": 65299.97938699333,
+        "mape_pct": 7.847706786629048
+      },
+      "Canberra": {
+        "n": 16,
+        "mae": 66023.61157130459,
+        "mape_pct": 7.463314381041402
+      },
+      "Gold Coast": {
+        "n": 18,
+        "mae": 46062.01914612404,
+        "mape_pct": 4.907717028388099
+      },
+      "Melbourne": {
+        "n": 373,
+        "mae": 60406.864117489546,
+        "mape_pct": 8.137264586251224
+      },
+      "Perth": {
+        "n": 80,
+        "mae": 57318.39188959692,
+        "mape_pct": 7.040333870740289
+      }
+    },
+    "Hist gradient boosting": {
+      "Adelaide": {
+        "n": 18,
+        "mae": 61155.88508883835,
+        "mape_pct": 8.016008315414675
+      },
+      "Brisbane": {
+        "n": 65,
+        "mae": 66411.59935343421,
+        "mape_pct": 7.98700450727972
+      },
+      "Canberra": {
+        "n": 16,
+        "mae": 63762.61726836569,
+        "mape_pct": 7.27729400525954
+      },
+      "Gold Coast": {
+        "n": 18,
+        "mae": 46348.40174666261,
+        "mape_pct": 4.90480513930339
+      },
+      "Melbourne": {
+        "n": 373,
+        "mae": 59879.497568910396,
+        "mape_pct": 8.02032713688033
+      },
+      "Perth": {
+        "n": 80,
+        "mae": 56192.53429945327,
+        "mape_pct": 6.920442837585003
+      }
+    }
+  },
+  "permutation_importance_mae_increase_aud": {
+    "suburb_median_price": 43696.647912133,
+    "land_m2": 13230.334293996886,
+    "suburb_sale_count": 4919.021155049006,
+    "sale_type": 520.9673753215626,
+    "city": 232.96534359088255,
+    "month_cos": 0.0,
+    "month_sin": 0.0,
+    "month_index": 0.0,
+    "log_land_m2": 0.0
+  },
+  "ridge_top_coefficients": {
+    "num__suburb_median_price": 81812.52443177957,
+    "num__log_land_m2": 28850.541492193865,
+    "cat__city_Gold Coast": 17280.219132152353,
+    "cat__city_Melbourne": -10493.766061956578,
+    "num__land_m2": -9214.303554766015,
+    "cat__sale_type_prior to auction": -8968.875030812515,
+    "cat__city_Canberra": -8478.867239281704,
+    "num__month_sin": 6854.092241494298,
+    "cat__sale_type_unknown": 6710.20621891089,
+    "num__month_index": -5624.27227943085,
+    "cat__sale_type_auction": -4250.93290460075,
+    "num__month_cos": -3595.5884636333203
+  },
+  "charts": [
+    "charts/mae_by_model.png",
+    "charts/predicted_vs_actual.png",
+    "charts/feature_importance.png"
+  ],
+  "caveats": [
+    "Sample is capped at $1,000,000 by design (truncation bias): results describe the sub-$1M segment only and predictions are clipped at the cap.",
+    "Withheld-price sales are excluded; if withheld prices skew high or low, the sample is biased accordingly.",
+    "No house size, age, condition or renovation features \u2014 only city, suburb, land size, sale type and sold month.",
+    "Suburb signal is a training-period median target encoding (out-of-fold for train rows); unseen suburbs fall back to the city median.",
+    "Latest month is a partial month in the source data, so the test set is smaller and may not represent a full month."
+  ]
+}

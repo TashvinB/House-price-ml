@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+# Raw scraped listings are never published. The app runs from model.pkl +
+# suburb_stats.csv (aggregated medians/counts) instead.
+data/
+.streamlit/secrets.toml

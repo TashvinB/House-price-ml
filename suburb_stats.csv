@@ -1,0 +1,718 @@
+city,suburb,suburb_median_price,suburb_sale_count
+Adelaide,Aberfoyle Park,906500.0,8
+Adelaide,Aldinga,959000.0,1
+Adelaide,Aldinga Beach,878000.0,17
+Adelaide,Andrews Farm,825000.0,37
+Adelaide,Angle Vale,855000.0,45
+Adelaide,Athelstone,980000.0,5
+Adelaide,Banksia Park,965000.0,3
+Adelaide,Blackwood,966500.0,1
+Adelaide,Blair Athol,835000.0,1
+Adelaide,Blakeview,795000.0,29
+Adelaide,Brahma Lodge,845000.0,1
+Adelaide,Burton,867500.0,6
+Adelaide,Christies Beach,930500.0,2
+Adelaide,Clovelly Park,948750.0,2
+Adelaide,Craigmore,810000.0,22
+Adelaide,Davoren Park,747500.0,8
+Adelaide,Dernancourt,940400.0,4
+Adelaide,Direk,801000.0,2
+Adelaide,Dover Gardens,975000.0,2
+Adelaide,Elizabeth Downs,760000.0,3
+Adelaide,Elizabeth East,812500.0,2
+Adelaide,Elizabeth North,713500.0,2
+Adelaide,Elizabeth Park,830000.0,1
+Adelaide,Enfield,967944.0,2
+Adelaide,Ethelton,985000.0,1
+Adelaide,Evanston,750000.0,7
+Adelaide,Evanston Gardens,820000.0,19
+Adelaide,Evanston Park,850000.0,11
+Adelaide,Evanston South,845000.0,6
+Adelaide,Exeter,955000.0,1
+Adelaide,Eyre,732500.0,8
+Adelaide,Fairview Park,901500.0,2
+Adelaide,Findon,980000.0,1
+Adelaide,Flagstaff Hill,935555.5,4
+Adelaide,Gawler East,850000.0,9
+Adelaide,Gawler South,887500.0,2
+Adelaide,Gawler West,800000.0,1
+Adelaide,Gilles Plains,912500.0,2
+Adelaide,Gillman,960000.0,1
+Adelaide,Golden Grove,926500.0,4
+Adelaide,Green Fields,860000.0,1
+Adelaide,Greenwith,950000.0,5
+Adelaide,Gulfview Heights,950000.0,2
+Adelaide,Hackham,835000.0,3
+Adelaide,Hallett Cove,975000.0,7
+Adelaide,Happy Valley,919500.0,5
+Adelaide,Hewett,840000.0,1
+Adelaide,Highbury,950000.0,3
+Adelaide,Hillbank,870000.0,15
+Adelaide,Hillcrest,920000.0,2
+Adelaide,Hillier,792000.0,3
+Adelaide,Holden Hill,970000.0,3
+Adelaide,Hope Valley,979000.0,2
+Adelaide,Huntfield Heights,875500.0,2
+Adelaide,Ingle Farm,955000.0,4
+Adelaide,Kilburn,740000.0,1
+Adelaide,Klemzig,955000.0,1
+Adelaide,Kurralta Park,976000.0,1
+Adelaide,Largs Bay,975000.0,1
+Adelaide,Largs North,942000.0,1
+Adelaide,Lightsview,920000.0,3
+Adelaide,Mansfield Park,950000.0,1
+Adelaide,Marino,770000.0,1
+Adelaide,Marleston,994000.0,1
+Adelaide,Mawson Lakes,980000.0,11
+Adelaide,McLaren Flat,940000.0,1
+Adelaide,McLaren Vale,940000.0,5
+Adelaide,Mitchell Park,962000.0,1
+Adelaide,Moana,950000.0,3
+Adelaide,Modbury,935000.0,5
+Adelaide,Modbury Heights,924000.0,4
+Adelaide,Modbury North,955000.0,3
+Adelaide,Morphett Vale,887500.0,12
+Adelaide,Mount Barker,865000.0,1
+Adelaide,Munno Para,757000.0,23
+Adelaide,Munno Para Downs,745000.0,7
+Adelaide,Munno Para West,758000.0,47
+Adelaide,Newton,775500.0,2
+Adelaide,Noarlunga Downs,920000.0,7
+Adelaide,Northfield,937000.0,1
+Adelaide,Northgate,890000.0,1
+Adelaide,O'Halloran Hill,920250.0,2
+Adelaide,Oakden,970000.0,1
+Adelaide,Old Reynella,925500.0,6
+Adelaide,Onkaparinga Heights,925000.0,1
+Adelaide,Onkaparinga Hills,927500.0,4
+Adelaide,Ottoway,916000.0,2
+Adelaide,Para Hills,830000.0,7
+Adelaide,Paradise,890000.0,3
+Adelaide,Parafield Gardens,903250.0,20
+Adelaide,Paralowie,866500.0,18
+Adelaide,Peterhead,980000.0,1
+Adelaide,Plympton,920000.0,2
+Adelaide,Plympton Park,888000.0,1
+Adelaide,Pooraka,910000.0,6
+Adelaide,Port Noarlunga,960000.0,3
+Adelaide,Port Noarlunga South,880000.0,1
+Adelaide,Port Willunga,885000.0,2
+Adelaide,Redwood Park,931000.0,4
+Adelaide,Reid,822500.0,2
+Adelaide,Reynella,922000.0,2
+Adelaide,Richmond,935000.0,1
+Adelaide,Ridgehaven,940000.0,5
+Adelaide,Riverlea Park,902500.0,31
+Adelaide,Rosewater,951000.0,2
+Adelaide,Rostrevor,980000.0,2
+Adelaide,Salisbury,875000.0,6
+Adelaide,Salisbury Downs,850000.0,2
+Adelaide,Salisbury East,830000.0,7
+Adelaide,Salisbury Heights,859500.0,10
+Adelaide,Salisbury North,850000.0,5
+Adelaide,Salisbury Park,947500.0,4
+Adelaide,Seaford Heights,903500.0,6
+Adelaide,Seaford Meadows,908500.0,24
+Adelaide,Seaford Rise,940000.0,15
+Adelaide,Seaton,870000.0,1
+Adelaide,Sellicks Beach,865000.0,3
+Adelaide,Sheidow Park,950500.0,2
+Adelaide,Smithfield,690000.0,2
+Adelaide,Somerton Park,985000.0,1
+Adelaide,St Agnes,960000.0,5
+Adelaide,St Clair,812500.0,6
+Adelaide,Sturt,965000.0,1
+Adelaide,Surrey Downs,968000.0,2
+Adelaide,Taperoo,855000.0,2
+Adelaide,Tea Tree Gully,931500.0,4
+Adelaide,Underdale,900000.0,2
+Adelaide,Valley View,927500.0,7
+Adelaide,Virginia,883000.0,25
+Adelaide,Vista,983000.0,1
+Adelaide,Walkley Heights,926000.0,2
+Adelaide,Waterfall Gully,690000.0,1
+Adelaide,Willaston,800000.0,7
+Adelaide,Windsor Gardens,1000000.0,1
+Adelaide,Woodcroft,865000.0,5
+Adelaide,Woodville,983500.0,2
+Adelaide,Wynn Vale,950000.0,7
+Brisbane,Acacia Ridge,950000.0,3
+Brisbane,Alexandra Hills,1000000.0,5
+Brisbane,Algester,942500.0,2
+Brisbane,Augustine Heights,952500.0,22
+Brisbane,Bahrs Scrub,945000.0,48
+Brisbane,Bald Hills,992500.0,2
+Brisbane,Banksia Beach,930000.0,3
+Brisbane,Bannockburn,921500.0,4
+Brisbane,Beachmere,970000.0,3
+Brisbane,Beenleigh,870000.0,5
+Brisbane,Belivah,930000.0,3
+Brisbane,Bellbird Park,925000.0,43
+Brisbane,Bellbowrie,935000.0,3
+Brisbane,Bellmere,895000.0,34
+Brisbane,Berrinba,959000.0,8
+Brisbane,Bethania,945000.0,4
+Brisbane,Birkdale,942500.0,2
+Brisbane,Blackstone,755000.0,1
+Brisbane,Bongaree,915000.0,2
+Brisbane,Boondall,535000.0,2
+Brisbane,Boronia Heights,925000.0,6
+Brisbane,Bracken Ridge,980000.0,9
+Brisbane,Brassall,845000.0,46
+Brisbane,Bray Park,976500.0,4
+Brisbane,Bridgeman Downs,960740.5,2
+Brisbane,Browns Plains,950000.0,7
+Brisbane,Bundamba,850000.0,11
+Brisbane,Burpengary,921250.0,46
+Brisbane,Burpengary East,920000.0,36
+Brisbane,Caboolture,890000.0,107
+Brisbane,Caboolture South,909750.0,30
+Brisbane,Camira,955000.0,3
+Brisbane,Capalaba,965000.0,7
+Brisbane,Carseldine,920000.0,1
+Brisbane,Cashmere,1000000.0,1
+Brisbane,Chambers Flat,922500.0,8
+Brisbane,Churchill,902500.0,2
+Brisbane,Chuwar,850000.0,5
+Brisbane,Cleveland,1000000.0,1
+Brisbane,Clontarf,988000.0,2
+Brisbane,Coalfalls,780000.0,2
+Brisbane,Collingwood Park,922500.0,48
+Brisbane,Coopers Plains,800000.0,1
+Brisbane,Cornubia,950000.0,3
+Brisbane,Crestmead,890000.0,33
+Brisbane,D'Aguilar,919500.0,6
+Brisbane,Daisy Hill,1000000.0,1
+Brisbane,Dakabin,949500.0,15
+Brisbane,Deception Bay,900000.0,19
+Brisbane,Deebing Heights,887750.0,34
+Brisbane,Doolandella,982500.0,4
+Brisbane,Drewvale,1000000.0,1
+Brisbane,Durack,926000.0,4
+Brisbane,Eagleby,940000.0,13
+Brisbane,East Ipswich,945000.0,2
+Brisbane,Eastern Heights,980500.0,3
+Brisbane,Edens Landing,956000.0,12
+Brisbane,Ellen Grove,925000.0,1
+Brisbane,Fitzgibbon,990000.0,1
+Brisbane,Flagstone,885000.0,69
+Brisbane,Flinders View,872570.0,14
+Brisbane,Forest Lake,953386.0,19
+Brisbane,Gailes,770000.0,1
+Brisbane,Goodna,900000.0,19
+Brisbane,Greenbank,930000.0,65
+Brisbane,Griffin,950000.0,64
+Brisbane,Heathwood,1000000.0,1
+Brisbane,Heritage Park,951500.0,10
+Brisbane,Hillcrest,980000.0,7
+Brisbane,Holmview,915000.0,33
+Brisbane,Inala,960000.0,1
+Brisbane,Ipswich,889495.0,2
+Brisbane,Jimboomba,905000.0,38
+Brisbane,Joyner,931000.0,7
+Brisbane,Kallangur,962500.0,26
+Brisbane,Karalee,920000.0,3
+Brisbane,Karana Downs,936350.0,2
+Brisbane,Karawatha,960000.0,1
+Brisbane,Kingston,930000.0,3
+Brisbane,Kippa-Ring,974250.0,2
+Brisbane,Kuraby,970000.0,2
+Brisbane,Kurwongbah,952500.0,2
+Brisbane,Lawnton,927500.0,6
+Brisbane,Leichhardt,801000.0,13
+Brisbane,Lilywood,904000.0,11
+Brisbane,Logan Central,852500.0,2
+Brisbane,Logan Reserve,892500.0,115
+Brisbane,Loganholme,900000.0,9
+Brisbane,Loganlea,906000.0,9
+Brisbane,Mango Hill,940000.0,19
+Brisbane,Margate,970000.0,1
+Brisbane,Marsden,925000.0,29
+Brisbane,Meadowbrook,941500.0,10
+Brisbane,Moggill,932500.0,1
+Brisbane,Morayfield,920000.0,138
+Brisbane,Mount Warren Park,889000.0,6
+Brisbane,Murrumba Downs,946250.0,18
+Brisbane,Narangba,949000.0,81
+Brisbane,New Beith,936950.0,1
+Brisbane,Newtown,930000.0,1
+Brisbane,Ningi,862500.0,14
+Brisbane,North Booval,815000.0,11
+Brisbane,North Ipswich,832500.0,2
+Brisbane,North Lakes,955500.0,50
+Brisbane,One Mile,875000.0,3
+Brisbane,Pallara,985000.0,5
+Brisbane,Park Ridge,914000.0,86
+Brisbane,Parkinson,1000000.0,3
+Brisbane,Petrie,940000.0,7
+Brisbane,Raceview,874500.0,25
+Brisbane,Redbank,875000.0,21
+Brisbane,Redbank Plains,865000.0,171
+Brisbane,Redland Bay,980000.0,9
+Brisbane,Regents Park,930000.0,15
+Brisbane,Richlands,1000000.0,1
+Brisbane,Ripley,927500.0,92
+Brisbane,Riverbend,871490.0,4
+Brisbane,Riverview,817500.0,2
+Brisbane,Rochedale South,980000.0,2
+Brisbane,Rosewood,851700.0,18
+Brisbane,Rothwell,930000.0,11
+Brisbane,Runcorn,990000.0,1
+Brisbane,Sadliers Crossing,985000.0,1
+Brisbane,Sandstone Point,970000.0,15
+Brisbane,Shailer Park,1000000.0,3
+Brisbane,Silkstone,900500.0,4
+Brisbane,Slacks Creek,948000.0,7
+Brisbane,South Maclean,863750.0,28
+Brisbane,South Ripley,922500.0,68
+Brisbane,Spring Mountain,967500.0,36
+Brisbane,Springfield,950000.0,20
+Brisbane,Springfield Lakes,946250.0,68
+Brisbane,Strathpine,952500.0,4
+Brisbane,Sunnybank,810000.0,1
+Brisbane,Sunnybank Hills,995000.0,1
+Brisbane,Taigum,930000.0,2
+Brisbane,Tanah Merah,920000.0,1
+Brisbane,The Gap,1000000.0,1
+Brisbane,Thorneside,990000.0,1
+Brisbane,Thornlands,920000.0,14
+Brisbane,Upper Caboolture,880000.0,33
+Brisbane,Victoria Point,970000.0,3
+Brisbane,Walloon,849669.0,26
+Brisbane,Warner,982000.0,11
+Brisbane,Waterford,922500.0,32
+Brisbane,Waterford West,925000.0,7
+Brisbane,White Rock,962500.0,12
+Brisbane,Willowbank,938000.0,1
+Brisbane,Windaroo,950000.0,1
+Brisbane,Woodend,958000.0,1
+Brisbane,Woodford,900000.0,3
+Brisbane,Woodridge,870000.0,4
+Brisbane,Wulkuraka,875000.0,5
+Brisbane,Wynnum,980000.0,1
+Brisbane,Yamanto,908000.0,16
+Brisbane,Yarrabilba,865000.0,141
+Brisbane,Yeerongpilly,1000000.0,1
+Canberra,Amaroo,966000.0,14
+Canberra,Banks,980000.0,9
+Canberra,Bonner,990000.0,19
+Canberra,Bonython,955000.0,4
+Canberra,Calwell,915000.0,7
+Canberra,Casey,957500.0,4
+Canberra,Charnwood,915000.0,4
+Canberra,Chisholm,950000.0,13
+Canberra,Conder,970000.0,8
+Canberra,Cook,835000.0,1
+Canberra,Coombs,782000.0,2
+Canberra,Crace,970000.0,3
+Canberra,Crestwood,892050.0,1
+Canberra,Dickson,969000.0,2
+Canberra,Duffy,850000.0,1
+Canberra,Dunlop,950000.0,12
+Canberra,Evatt,1000000.0,1
+Canberra,Fadden,930000.0,1
+Canberra,Fisher,930000.0,1
+Canberra,Florey,940000.0,3
+Canberra,Flynn,950000.0,9
+Canberra,Forde,975000.0,2
+Canberra,Franklin,935000.0,1
+Canberra,Fraser,975000.0,5
+Canberra,Gilmore,984000.0,6
+Canberra,Giralang,935000.0,3
+Canberra,Googong,946000.0,37
+Canberra,Gordon,971000.0,5
+Canberra,Gowrie,980000.0,8
+Canberra,Gungahlin,915000.0,7
+Canberra,Harrison,952250.0,11
+Canberra,Higgins,930000.0,1
+Canberra,Holt,899500.0,10
+Canberra,Isabella Plains,930000.0,9
+Canberra,Jacka,994000.0,1
+Canberra,Jerrabomberra,985000.0,5
+Canberra,Kaleen,895500.0,2
+Canberra,Kambah,936500.0,10
+Canberra,Karabar,972000.0,1
+Canberra,Latham,854500.0,4
+Canberra,MacGregor,975500.0,8
+Canberra,Macarthur,908000.0,2
+Canberra,Macgregor,921000.0,1
+Canberra,McKellar,956500.0,1
+Canberra,Melba,960500.0,6
+Canberra,Monash,970000.0,5
+Canberra,Moncrieff,992500.0,2
+Canberra,Ngunnawal,960000.0,12
+Canberra,Nicholls,900000.0,2
+Canberra,Oxley,1000000.0,1
+Canberra,Page,940000.0,1
+Canberra,Palmerston,980000.0,9
+Canberra,Queanbeyan,850000.0,12
+Canberra,Queanbeyan East,959000.0,2
+Canberra,Queanbeyan West,807500.0,2
+Canberra,Richardson,840000.0,1
+Canberra,Rivett,945000.0,1
+Canberra,Scullin,870000.0,3
+Canberra,Spence,947500.0,6
+Canberra,Strathnairn,955000.0,7
+Canberra,Taylor,920000.0,8
+Canberra,Theodore,947000.0,6
+Canberra,Throsby,945000.0,2
+Canberra,Torrens,965000.0,1
+Canberra,Tralee,947500.0,8
+Canberra,Wanniassa,947500.0,10
+Canberra,Waramanga,860000.0,1
+Canberra,Watson,980000.0,1
+Canberra,Weetangera,892500.0,2
+Canberra,Weston,957500.0,1
+Canberra,Whitlam,1000000.0,3
+Gold Coast,Arundel,930000.0,3
+Gold Coast,Ashmore,962500.0,2
+Gold Coast,Coomera,955000.0,56
+Gold Coast,Helensvale,960000.0,2
+Gold Coast,Highland Park,1000000.0,1
+Gold Coast,Lower Beechmont,880000.0,1
+Gold Coast,Maudsland,1000000.0,2
+Gold Coast,Molendinar,985000.0,1
+Gold Coast,Nerang,999000.0,1
+Gold Coast,Ormeau,965000.0,50
+Gold Coast,Ormeau Hills,977500.0,18
+Gold Coast,Oxenford,1000000.0,9
+Gold Coast,Pacific Pines,980000.0,11
+Gold Coast,Pimpama,945000.0,109
+Gold Coast,Southport,987500.0,2
+Gold Coast,Tamborine Mountain,1000000.0,1
+Gold Coast,Upper Coomera,950000.0,42
+Gold Coast,Willow Vale,980000.0,6
+Melbourne,Aintree,760000.0,23
+Melbourne,Albanvale,745500.0,6
+Melbourne,Altona Meadows,889000.0,14
+Melbourne,Altona North,949500.0,5
+Melbourne,Ardeer,895000.0,1
+Melbourne,Avondale Heights,866500.0,1
+Melbourne,Bayswater,917750.0,12
+Melbourne,Bayswater North,955000.0,11
+Melbourne,Beaconsfield,900000.0,21
+Melbourne,Belgrave,915000.0,4
+Melbourne,Belgrave Heights,747000.0,1
+Melbourne,Berwick,895000.0,134
+Melbourne,Beveridge,630000.0,93
+Melbourne,Blackburn,990000.0,1
+Melbourne,Bonnie Brook,690000.0,40
+Melbourne,Boronia,882500.0,14
+Melbourne,Botanic Ridge,920000.0,24
+Melbourne,Briar Hill,983000.0,2
+Melbourne,Brookfield,608500.0,40
+Melbourne,Bulla,710000.0,1
+Melbourne,Bulleen,970000.0,1
+Melbourne,Bundoora,856750.0,24
+Melbourne,Burnside,815000.0,14
+Melbourne,Burnside Heights,780000.0,21
+Melbourne,Cairnlea,930000.0,13
+Melbourne,Campbellfield,705000.0,2
+Melbourne,Cannons Creek,730000.0,1
+Melbourne,Caroline Springs,830000.0,57
+Melbourne,Carrum Downs,873000.0,50
+Melbourne,Chelsea,920000.0,1
+Melbourne,Chelsea Heights,970000.0,1
+Melbourne,Chirnside Park,900000.0,13
+Melbourne,Clayton South,883000.0,2
+Melbourne,Clyde,740000.0,162
+Melbourne,Clyde North,750000.0,118
+Melbourne,Cobblebank,654250.0,48
+Melbourne,Cockatoo,957500.0,2
+Melbourne,Craigieburn,765000.0,255
+Melbourne,Cranbourne,800000.0,66
+Melbourne,Cranbourne East,783750.0,134
+Melbourne,Cranbourne North,820000.0,46
+Melbourne,Cranbourne South,840000.0,17
+Melbourne,Cranbourne West,812500.0,72
+Melbourne,Croydon,905500.0,12
+Melbourne,Croydon Hills,927500.0,2
+Melbourne,Croydon North,963000.0,4
+Melbourne,Dandenong,857500.0,10
+Melbourne,Dandenong North,882500.0,12
+Melbourne,Deanside,690000.0,80
+Melbourne,Deer Park,805000.0,33
+Melbourne,Delahey,781000.0,10
+Melbourne,Derrimut,870000.0,36
+Melbourne,Diamond Creek,930000.0,5
+Melbourne,Diggers Rest,727500.0,40
+Melbourne,Doncaster East,975000.0,1
+Melbourne,Donnybrook,666650.0,180
+Melbourne,Doreen,835000.0,175
+Melbourne,Emerald,932500.0,6
+Melbourne,Endeavour Hills,900000.0,32
+Melbourne,Epping,780000.0,69
+Melbourne,Eynesbury,710000.0,67
+Melbourne,Fawkner,951500.0,14
+Melbourne,Ferntree Gully,950000.0,18
+Melbourne,Frankston,865000.0,49
+Melbourne,Fraser Rise,720000.0,159
+Melbourne,Gladstone Park,837500.0,14
+Melbourne,Glenroy,950000.0,15
+Melbourne,Greensborough,950000.0,15
+Melbourne,Greenvale,820250.0,120
+Melbourne,Hadfield,899500.0,4
+Melbourne,Hallam,853500.0,16
+Melbourne,Hampton Park,785000.0,54
+Melbourne,Harkness,650000.0,97
+Melbourne,Heathmont,980000.0,1
+Melbourne,Heidelberg,963000.0,1
+Melbourne,Heidelberg West,1000000.0,1
+Melbourne,Hillside,868000.0,46
+Melbourne,Hoppers Crossing,754000.0,73
+Melbourne,Junction Village,802000.0,9
+Melbourne,Kalkallo,665000.0,101
+Melbourne,Kealba,805000.0,11
+Melbourne,Keilor,892000.0,7
+Melbourne,Keilor Downs,873000.0,11
+Melbourne,Keilor East,930000.0,3
+Melbourne,Keilor Park,890000.0,3
+Melbourne,Keysborough,925000.0,17
+Melbourne,Kilsyth,850000.0,5
+Melbourne,Kingsbury,930000.0,3
+Melbourne,Knoxfield,915000.0,5
+Melbourne,Koo Wee Rup,772500.0,16
+Melbourne,Kurunjang,653750.0,36
+Melbourne,Lalor,825000.0,11
+Melbourne,Langwarrin,752000.0,1
+Melbourne,Lilydale,892500.0,2
+Melbourne,Lynbrook,880000.0,23
+Melbourne,Lyndhurst,890000.0,24
+Melbourne,Lysterfield,955000.0,3
+Melbourne,Mambourin,645000.0,48
+Melbourne,Manor Lakes,660000.0,133
+Melbourne,McCrae,950000.0,1
+Melbourne,Meadow Heights,736250.0,10
+Melbourne,Melton,650500.0,14
+Melbourne,Melton South,607000.0,9
+Melbourne,Melton West,700000.0,6
+Melbourne,Mernda,770000.0,141
+Melbourne,Mickleham,710000.0,199
+Melbourne,Mill Park,847000.0,47
+Melbourne,Mitcham,950000.0,1
+Melbourne,Monbulk,925000.0,4
+Melbourne,Montmorency,895000.0,1
+Melbourne,Montrose,925000.0,5
+Melbourne,Mooroolbark,910000.0,21
+Melbourne,Mornington,990000.0,1
+Melbourne,Mount Dandenong,930000.0,1
+Melbourne,Mulgrave,894000.0,4
+Melbourne,Nar Nar Goon North,725500.0,6
+Melbourne,Narre Warren,850000.0,72
+Melbourne,Narre Warren South,850000.0,121
+Melbourne,Noble Park,910000.0,8
+Melbourne,Noble Park North,902500.0,4
+Melbourne,Officer,785000.0,168
+Melbourne,Officer South,845000.0,21
+Melbourne,Olinda,955000.0,1
+Melbourne,Pakenham,750000.0,250
+Melbourne,Pascoe Vale,995000.0,3
+Melbourne,Point Cook,830000.0,391
+Melbourne,Preston,927500.0,2
+Melbourne,Reservoir,899500.0,12
+Melbourne,Ringwood,950000.0,7
+Melbourne,Ringwood East,910000.0,7
+Melbourne,Rockbank,655000.0,65
+Melbourne,Rowville,962000.0,25
+Melbourne,Roxburgh Park,762500.0,62
+Melbourne,Sanctuary Lakes,893750.0,20
+Melbourne,Seabrook,887500.0,14
+Melbourne,Seaford,900000.0,5
+Melbourne,Skye,880000.0,33
+Melbourne,South Morang,870000.0,66
+Melbourne,Springvale,927000.0,5
+Melbourne,Springvale South,770000.0,1
+Melbourne,St Albans,810500.0,24
+Melbourne,Strathtulloh,650000.0,85
+Melbourne,Sunbury,756000.0,183
+Melbourne,Sunshine North,882000.0,5
+Melbourne,Sunshine West,850000.0,12
+Melbourne,Sydenham,875000.0,16
+Melbourne,Tarneit,685000.0,600
+Melbourne,Taylors Hill,923600.0,36
+Melbourne,Taylors Lakes,921000.0,19
+Melbourne,The Basin,765000.0,1
+Melbourne,Thornhill Park,635000.0,86
+Melbourne,Toolern Vale,907500.0,1
+Melbourne,Truganina,695000.0,331
+Melbourne,Tullamarine,890000.0,2
+Melbourne,Upwey,910000.0,9
+Melbourne,Vermont South,890000.0,1
+Melbourne,Viewbank,947500.0,2
+Melbourne,Wallan,615000.0,117
+Melbourne,Wantirna,971750.0,12
+Melbourne,Weir Views,621500.0,98
+Melbourne,Werribee,725000.0,233
+Melbourne,Westmeadows,783000.0,4
+Melbourne,Wheelers Hill,965000.0,2
+Melbourne,Williams Landing,875000.0,48
+Melbourne,Williamstown North,975000.0,1
+Melbourne,Wollert,743500.0,258
+Melbourne,Woodstock,652500.0,12
+Melbourne,Wyndham Vale,622500.0,190
+Melbourne,Yallambie,940000.0,5
+Perth,Alexander Heights,934000.0,8
+Perth,Alkimos,896250.0,112
+Perth,Anketell,849500.0,7
+Perth,Armadale,780000.0,11
+Perth,Ascot,980000.0,1
+Perth,Ashby,926500.0,12
+Perth,Ashfield,945000.0,2
+Perth,Atwell,881000.0,11
+Perth,Aubin Grove,915000.0,5
+Perth,Aveley,865000.0,63
+Perth,Balcatta,922500.0,2
+Perth,Baldivis,850000.0,341
+Perth,Balga,850000.0,6
+Perth,Ballajura,920000.0,21
+Perth,Banksia Grove,880000.0,71
+Perth,Bassendean,987500.0,2
+Perth,Bayswater,950000.0,3
+Perth,Beckenham,857500.0,6
+Perth,Bedford,730000.0,3
+Perth,Bedfordale,840000.0,1
+Perth,Beechboro,920000.0,6
+Perth,Beeliar,970000.0,17
+Perth,Beldon,925000.0,2
+Perth,Bellevue,900000.0,3
+Perth,Belmont,955000.0,3
+Perth,Bennett Springs,908000.0,17
+Perth,Bentley,915000.0,11
+Perth,Bertram,830000.0,39
+Perth,Bibra Lake,993750.0,6
+Perth,Brabham,895000.0,79
+Perth,Brookdale,780000.0,15
+Perth,Bullsbrook,858000.0,27
+Perth,Bushmead,922500.0,8
+Perth,Butler,890000.0,63
+Perth,Byford,860000.0,152
+Perth,Calista,800000.0,1
+Perth,Camillo,890000.0,5
+Perth,Canning Vale,930000.0,23
+Perth,Cannington,885000.0,5
+Perth,Carlisle,949000.0,4
+Perth,Carramar,950000.0,13
+Perth,Caversham,906250.0,22
+Perth,Champion Lakes,880000.0,5
+Perth,Clarkson,890000.0,47
+Perth,Cloverdale,875000.0,9
+Perth,Cockburn Central,955000.0,5
+Perth,Coolbellup,942500.0,6
+Perth,Cooloongup,820000.0,15
+Perth,Craigie,900000.0,3
+Perth,Currambine,971000.0,5
+Perth,Darch,1000000.0,1
+Perth,Darlington,915000.0,1
+Perth,Dayton,897500.0,36
+Perth,Dianella,915000.0,2
+Perth,East Cannington,930000.0,15
+Perth,Eden Hill,960000.0,3
+Perth,Eglinton,870000.0,80
+Perth,Ellenbrook,877500.0,94
+Perth,Embleton,885000.0,2
+Perth,Forrestdale,870000.0,17
+Perth,Forrestfield,922500.0,30
+Perth,Girrawheen,855000.0,2
+Perth,Golden Bay,850000.0,42
+Perth,Gosnells,850000.0,38
+Perth,Greenmount,985000.0,1
+Perth,Greenwood,999000.0,5
+Perth,Hamilton Hill,935000.0,7
+Perth,Hammond Park,925000.0,24
+Perth,Harrisdale,935000.0,15
+Perth,Haynes,862500.0,24
+Perth,Heathridge,862500.0,2
+Perth,Helena Valley,925000.0,2
+Perth,Henley Brook,924750.0,22
+Perth,High Wycombe,900000.0,19
+Perth,Hilbert,845000.0,48
+Perth,Hocking,960000.0,11
+Perth,Huntingdale,850000.0,24
+Perth,Innaloo,850000.0,1
+Perth,Jane Brook,950000.0,13
+Perth,Jarrahdale,890000.0,1
+Perth,Jindalee,935000.0,12
+Perth,Joondalup,965000.0,3
+Perth,Joondanna,930000.0,1
+Perth,Karnup,820000.0,25
+Perth,Kelmscott,875000.0,11
+Perth,Kenwick,850000.0,9
+Perth,Kewdale,977900.0,2
+Perth,Kiara,905000.0,1
+Perth,Kingsley,1000000.0,1
+Perth,Kinross,933000.0,10
+Perth,Koondoola,355000.0,1
+Perth,Landsdale,950000.0,10
+Perth,Langford,825000.0,6
+Perth,Leda,792500.0,14
+Perth,Lockridge,789500.0,4
+Perth,Lynwood,930000.0,7
+Perth,Maddington,840000.0,26
+Perth,Madeley,965000.0,5
+Perth,Maida Vale,982500.0,4
+Perth,Mandogalup,860000.0,7
+Perth,Marangaroo,950500.0,13
+Perth,Martin,836000.0,2
+Perth,Medina,785000.0,4
+Perth,Merriwa,850000.0,26
+Perth,Middle Swan,857500.0,10
+Perth,Midland,1000000.0,1
+Perth,Midvale,890000.0,14
+Perth,Mirrabooka,960000.0,3
+Perth,Morley,919000.0,16
+Perth,Mount Helena,905000.0,2
+Perth,Mount Nasura,934500.0,4
+Perth,Mount Richon,927500.0,8
+Perth,Mundaring,988500.0,2
+Perth,Mundijong,850000.0,3
+Perth,Nollamara,905000.0,6
+Perth,Orelia,822000.0,13
+Perth,Palmyra,805000.0,1
+Perth,Parkwood,940000.0,2
+Perth,Parmelia,780000.0,21
+Perth,Pearsall,930000.0,13
+Perth,Piara Waters,955000.0,31
+Perth,Port Kennedy,888000.0,77
+Perth,Queens Park,957500.0,10
+Perth,Quinns Rocks,940000.0,29
+Perth,Redcliffe,930000.0,10
+Perth,Ridgewood,874875.0,30
+Perth,Rockingham,900000.0,23
+Perth,Safety Bay,954025.0,10
+Perth,Secret Harbour,880000.0,49
+Perth,Seville Grove,855000.0,46
+Perth,Shoalwater,877500.0,8
+Perth,Sinagra,947000.0,14
+Perth,Singleton,870000.0,21
+Perth,South Guildford,985000.0,6
+Perth,South Lake,940000.0,8
+Perth,Southern River,915000.0,24
+Perth,Spearwood,960000.0,2
+Perth,St James,930000.0,1
+Perth,Stoneville,970000.0,1
+Perth,Stratton,818500.0,6
+Perth,Success,950000.0,15
+Perth,Swan View,917500.0,8
+Perth,Tapping,965000.0,20
+Perth,The Vines,960000.0,5
+Perth,Thornlie,922500.0,50
+Perth,Treeby,980000.0,16
+Perth,Two Rocks,790000.0,33
+Perth,Upper Swan,910000.0,2
+Perth,Victoria Park,970000.0,1
+Perth,Waikiki,867500.0,48
+Perth,Wandi,967500.0,16
+Perth,Wanneroo,955000.0,12
+Perth,Warnbro,845000.0,45
+Perth,Warwick,970000.0,1
+Perth,Wattle Grove,922000.0,7
+Perth,Wellard,863000.0,87
+Perth,Westminster,835000.0,4
+Perth,Whitby,802500.0,10
+Perth,Willagee,725000.0,1
+Perth,Willetton,980000.0,1
+Perth,Wilson,900000.0,1
+Perth,Wooroloo,998000.0,1
+Perth,Yanchep,850000.0,72
+Perth,Yangebup,962500.0,6
+Perth,Yokine,938000.0,1
